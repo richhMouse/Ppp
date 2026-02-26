@@ -1,0 +1,21 @@
+MongoDB Memory Server Connected: 127.0.0.1
+
+========================================
+  Default Admin User Created!
+  Email:    admin@admin.com
+  Password: admin123
+========================================
+
+UNCAUGHT EXCEPTION! Shutting down...
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listFile parsing error: TypeError: pdfParse is not a function
+    at extractTextFromFile (/media/toufik_raja/New Volume/Ppp/backend/routes/resumeRoutes.js:61:26)
+    at /media/toufik_raja/New Volume/Ppp/backend/routes/resumeRoutes.js:101:28
+    at Layer.handle [as handle_request] (/media/toufik_raja/New Volume/Ppp/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/media/toufik_raja/New Volume/Ppp/backend/node_modules/express/lib/router/route.js:149:13)
+    at /media/toufik_raja/New Volume/Ppp/backend/routes/resumeRoutes.js:92:5
+    at done (/media/toufik_raja/New Volume/Ppp/backend/node_modules/multer/lib/make-middleware.js:59:7)
+    at indicateDone (/media/toufik_raja/New Volume/Ppp/backend/node_modules/multer/lib/make-middleware.js:63:68)
+    at /media/toufik_raja/New Volume/Ppp/backend/node_modules/multer/lib/make-middleware.js:176:11
+    at WriteStream.<anonymous> (/media/toufik_raja/New Volume/Ppp/backend/node_modules/multer/storage/disk.js:43:9)
+    at WriteStream.emit (node:events:536:35)
